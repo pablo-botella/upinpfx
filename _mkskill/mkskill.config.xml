@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mkskill>
   <version-spec params="major:byte,minor:[0-99],build:word">
-    <version major="0" minor="0" build="1" lock="major">
-      <ts></ts>
+    <version major="0" minor="0" build="2" lock="major">
+      <ts>2026-12-26T12:48:33Z</ts>
     </version>
-    <label key="title" volatile="true" default-to-ts="true"></label>
+    <label key="title" volatile="true" default-to-ts="true">2026-12-26T12:48:33Z</label>
     <create file="__publish.bat" git-ignore="true" eol="crlf">
 @echo off
 set TAG={$$$ version $$$}
@@ -25,5 +25,6 @@ exit /b 1
       <description>upinpfx, the PKCS#12 side of upin (Utilities for Private Infrastructure and Names): read and write whole .pfx / .p12 files as a store of certificates, private keys (any number), revocation lists and secrets, with aliases and the Java trust mark; list them, pair each key with its certificate and chain, and hand a pair to crypto/tls. Reads what OpenSSL, Java keytool and Windows write, old and new ciphers; writes a modern or a legacy profile. On Windows it also reads a CA with its private key from the certificate store into memory, ready to sign with upin. Standard library only, its one requirement is upin. Use when working with github.com/pablo-botella/upinpfx or when a Go program has to read, edit or serve from PKCS#12 files.</description>
     </meta>
   </project>
-  <version-history max="10"></version-history>
+  <version-history max="10">
+    <release version="v0.0.2" ts="2026-12-26T12:48:33Z" title="2026-12-26T12:48:33Z" method="vinc-build"></release></version-history>
 </mkskill>
